@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1773250493167,
+      "tag": "0000_sloppy_stephen_strange",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1773250787050,
+      "tag": "0001_certain_dreadnoughts",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1773253310213,
+      "tag": "0002_swift_gauntlet",
+      "breakpoints": true
+    }
+  ]
+}
